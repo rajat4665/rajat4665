@@ -1,75 +1,41 @@
-<div align="center">
+# Rajat Sharma
 
-<img src="https://raw.githubusercontent.com/mitul3737/mitul3737/main/Wave.gif" width="32"/>
-<h1>Hi, I'm Rajat Sharma</h1>
+**Senior Backend Engineer · Python, Django/DRF, FastAPI, AWS** · Delhi, India  
+8+ years building APIs and data pipelines that stay fast as they grow.
 
-Senior Software Engineer · Python & Django/DRF Developer · Delhi, India
+[LinkedIn](https://www.linkedin.com/in/rajat-sharma-dev/) · [Portfolio](https://rajat4665.github.io/rajat_portfolio/) · [CV (PDF)](https://rajat4665.github.io/rajat4665/Rajat_Sharma_CV.pdf) · rajat4665@gmail.com
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Senior+Software+Engineer+%40+SII+Group+India;Python+%7C+Django+%2F+DRF+%7C+FastAPI;AWS+%7C+GCP+%7C+Azure;Building+GenAI-powered+workflows" alt="Typing SVG" />
+---
 
-</div>
+### What I do
 
-<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+I design and scale backend systems: REST APIs, async task pipelines, and the database layer underneath them.
+I care about the boring things that keep production calm: predictable query counts, clean schemas, idempotent jobs, and good observability.
 
-Senior Software Engineer with **8+ years** of experience building scalable web apps and REST APIs with Python, Django/DRF and FastAPI. I like eliminating N+1 queries, designing clean database schemas, and shipping cloud-native systems on AWS, GCP and Azure. Currently leading backend development on **Reuters Connect**, a global news content distribution platform, at SII Group India.
+### Selected work
 
-- 🔭 Currently building serverless data pipelines and partner integrations for Reuters Connect (AWS Lambda, S3, DynamoDB, SWF)
-- 🤖 Exploring GenAI-powered workflows with the Claude API, OpenAI API and LiteLLM
-- 👯 Open to collaborating on REST APIs, web scraping and database-heavy projects
-- 💬 Ask me about Django/DRF, API design, query optimisation or AWS
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/rajat-sharma-dev/) or at **rajat4665@gmail.com**
-- 🌐 Portfolio: [rajat4665.github.io/rajat_portfolio](https://rajat4665.github.io/rajat_portfolio/)
-- 📄 [Download my CV](https://rajat4665.github.io/rajat4665/Rajat_Sharma_CV.pdf)
-- ⚡ Fun fact: I love automating things with Python and hunting bugs
+| Project | What I built |
+|---|---|
+| **Reuters Connect** (SII Group) | Leading backend for a global news distribution platform: serverless ingestion pipelines and partner integrations on AWS Lambda, S3, DynamoDB, SWF |
+| **IoT vending platform** (Grubox) | Django/DRF + Celery backend controlling 350+ vending machines: telemetry, inventory, payments, remote commands |
+| **API performance work** | Profiled and fixed N+1 queries across DRF endpoints using `select_related` / `prefetch_related` / `Prefetch`, annotations and query-count tests in CI |
+| **Team lead** (VR TechSoft) | Led a small backend team, set code-review and API standards, mentored juniors |
 
-<br clear="right"/>
+### Open source
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rajat4665&label=Profile%20views&color=0e75b6&style=flat-square" alt="rajat4665 profile views" />
-  <img src="https://img.shields.io/github/followers/rajat4665?style=flat-square&color=0e75b6&label=Followers" alt="rajat4665 followers" />
-</p>
+- [**web-scraping-with-python**](https://github.com/rajat4665/web-scraping-with-python): practical scraping guide (84★)
+- [**excel-lock**](https://github.com/rajat4665/excel-lock): lightweight Python library to lock and encrypt `.xlsx` files
+- [**django-query-optimization-tricks**](https://github.com/rajat4665/django-query-optimization-tricks): ORM patterns for avoiding N+1 queries
+- [**fast_api_based_web_scraper**](https://github.com/rajat4665/fast_api_based_web_scraper): async scraping service on FastAPI
 
-## 🛠️ Languages, Frameworks & Tools
+### Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,js,vue,angular,html,css,bootstrap" alt="core stack" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,redis,aws,gcp,azure,docker,kubernetes,jenkins,git,postman" alt="cloud and devops" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=claude,openai" alt="AI and GenAI" /> &nbsp;
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white" alt="celery"/>
-  <img src="https://img.shields.io/badge/Scrapy-60A839?style=flat&logo=scrapy&logoColor=white" alt="scrapy"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat&logo=selenium&logoColor=white" alt="selenium"/>
-  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat&logo=sentry&logoColor=white" alt="sentry"/>
-  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat&logo=datadog&logoColor=white" alt="datadog"/>
-</p>
+**Backend:** Python · Django · DRF · FastAPI · Celery · Redis  
+**Data:** PostgreSQL · MySQL · DynamoDB · query optimisation · schema design  
+**Cloud & ops:** AWS (Lambda, S3, DynamoDB, EC2, SWF) · GCP · Azure · Docker · Kubernetes · Jenkins · Sentry · Datadog  
+**Also:** Scrapy · Selenium · Claude API · OpenAI API · LiteLLM
 
-## ☁️ AWS Services I Work With
+### Currently
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=flat&logo=awslambda&logoColor=white" alt="AWS Lambda"/>
-  <img src="https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white" alt="Amazon S3"/>
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white" alt="DynamoDB"/>
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat&logo=amazonec2&logoColor=white" alt="Amazon EC2"/>
-  <img src="https://img.shields.io/badge/RDS-527FFF?style=flat&logo=amazonrds&logoColor=white" alt="Amazon RDS"/>
-  <img src="https://img.shields.io/badge/Step%20Functions-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="Step Functions"/>
-  <img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat&logo=amazonaws&logoColor=white" alt="CloudFormation"/>
-  <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudWatch"/>
-  <img src="https://img.shields.io/badge/SES-FF9900?style=flat&logo=amazonaws&logoColor=white" alt="Amazon SES"/>
-  <img src="https://img.shields.io/badge/SNS-FF4F8B?style=flat&logo=amazonsns&logoColor=white" alt="Amazon SNS"/>
-</p>
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/rajat-sharma-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rajat4665@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://www.hackerrank.com/rajat4665" target="_blank"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-  <a href="https://leetcode.com/rajat4665/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://medium.com/@rajat4665" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://www.instagram.com/awsmrajat" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-</p>
-
-<p align="center"><em>Thanks for stopping by — always happy to connect, so say hi! 😊</em></p>
+- Building GenAI-assisted workflows with the Claude and OpenAI APIs via LiteLLM
+- Open to senior/lead backend roles and to collaborating on API- and data-heavy projects
