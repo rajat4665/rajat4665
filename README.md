@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/mitul3737/mitul3737/main/Wave.gif" width="32"/>
 <h1>Hi, I'm Rajat Sharma</h1>
 
-Senior Software Engineer · Python & Django/DRF Developer · Pune, India
+Senior Software Engineer · Python & Django/DRF Developer · Delhi, India
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Senior+Software+Engineer+%40+SII+Group+India;Python+%7C+Django+%2F+DRF+%7C+FastAPI;AWS+%7C+GCP+%7C+Azure;Building+GenAI-powered+workflows" alt="Typing SVG" />
 
