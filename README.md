@@ -25,8 +25,8 @@ I care about the boring things that keep production calm: predictable query coun
 
 - [**web-scraping-with-python**](https://github.com/rajat4665/web-scraping-with-python): practical scraping guide (84★)
 - [**excel-lock**](https://github.com/rajat4665/excel-lock): lightweight Python library to lock and encrypt `.xlsx` files
-- [**django-query-optimization-tricks**](https://github.com/rajat4665/django-query-optimization-tricks): ORM patterns for avoiding N+1 queries
-- [**fast_api_based_web_scraper**](https://github.com/rajat4665/fast_api_based_web_scraper): async scraping service on FastAPI
+- [**django-query-optimization-tricks**](https://github.com/rajat4665/django-query-optimization-tricks): tested ORM patterns that cut an endpoint from 122 queries to 3
+- [**fast_api_based_web_scraper**](https://github.com/rajat4665/fast_api_based_web_scraper): token-protected scraping REST API on FastAPI
 
 ### Stack
 
